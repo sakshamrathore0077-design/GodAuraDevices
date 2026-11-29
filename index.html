@@ -420,6 +420,16 @@
                 height: 26px;
             }
         }
+
+        /* Policy page specific */
+        .policy-section{margin-bottom:32px}
+        .policy-section:last-child{margin-bottom:0}
+        .policy-section h2{font-size:1.25rem;font-weight:700;margin-bottom:12px;color:var(--text-primary)}
+        .policy-section h3{font-size:1rem;font-weight:600;margin:16px 0 8px;color:var(--accent-color)}
+        .policy-section p{margin-bottom:12px;line-height:1.7}
+        .policy-section ul{margin-left:20px;margin-bottom:12px;line-height:1.7}
+        .policy-section li{margin-bottom:6px}
+        .policy-badge{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;background:var(--accent-bg);border:1px solid var(--accent-border);font-size:12px;font-weight:600;color:var(--accent-color);margin-bottom:16px}
     </style>
 </head>
 
@@ -467,6 +477,7 @@
                     <a href="#about" class="nav-link text-sm font-medium" onclick="event.preventDefault(); goHome();">About Us</a>
                     <a href="#research" class="nav-link text-sm font-medium" onclick="event.preventDefault(); goHome();">Research</a>
                     <a href="#products" class="nav-link text-sm font-medium" onclick="event.preventDefault(); goHome();">Product</a>
+                    <a href="#policies" class="nav-link text-sm font-medium" onclick="event.preventDefault(); showPage('policies');">Policies</a>
                 </div>
                 <div class="flex items-center gap-2 sm:gap-4">
                     <button onclick="toggleTheme()" class="theme-toggle" aria-label="Toggle theme">
@@ -495,6 +506,7 @@
                 <a href="#about" onclick="toggleMobileMenu(); goHome();" style="color:var(--text-secondary)" class="py-2 border-b">About Us</a>
                 <a href="#research" onclick="toggleMobileMenu(); goHome();" style="color:var(--text-secondary)" class="py-2 border-b">Research</a>
                 <a href="#products" onclick="toggleMobileMenu(); goHome();" style="color:var(--text-secondary)" class="py-2 border-b">Product</a>
+                <a href="#policies" onclick="toggleMobileMenu(); showPage('policies');" style="color:var(--text-secondary)" class="py-2 border-b">Policies</a>
                 <button onclick="handleSignInClick(); toggleMobileMenu();" class="mt-4 text-white rounded-xl px-5 py-3 text-sm font-medium flex items-center justify-center gap-2" style="background:var(--btn-bg);box-shadow:var(--btn-shadow)">
                     <i data-lucide="log-in" class="w-4 h-4"></i> <span id="mobileSignInLabel">Sign In</span>
                 </button>
@@ -555,7 +567,7 @@
                             <img src="123f0ecb-a22b-4bba-9f54-ca18633f0894.jpeg" alt="Meditation" class="w-full h-[260px] sm:h-[380px] md:h-[460px] object-cover">
                         </div>
                         <div class="absolute -bottom-4 -right-4 sm:-bottom-6 sm:-right-6 rounded-2xl p-3 sm:p-5" style="background:var(--bg-secondary);border:1px solid var(--accent-border);box-shadow:var(--shadow-md)">
-                            <div class="text-2xl sm:text-3xl font-bold accent-text-bright">2026</div>
+                            <div class="text-2xl sm:text-3xl font-bold accent-text-bright">2022</div>
                             <div class="text-[10px] sm:text-xs mt-0.5 sm:mt-1" style="color:var(--text-muted)">Founded</div>
                         </div>
                     </div>
@@ -708,19 +720,21 @@
                             <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
                         </div>
                         <div class="p-4 sm:p-6">
-    <h3 class="text-lg sm:text-xl font-semibold mb-2" style="color:var(--text-primary)">GodAura Pro</h3>
-    <p class="text-xs sm:text-sm leading-relaxed mb-4" style="color:var(--text-secondary)">
-        Advanced meditation headband with <span class="accent-text-subtle">real-time brainwave tracking</span> and adaptive vibration therapy.
-    </p>
-    <div class="flex items-center justify-between flex-wrap gap-2">
-        <div class="flex flex-col">
-            <span class="text-2xl sm:text-3xl line-through" style="color:var(--text-muted)">₹14,999</span>
-            <span class="text-xl sm:text-2xl font-bold accent-text-bright">₹11,999</span>
-            <span class="text-xs mt-0.5" style="color:#10b981;font-weight:600;">Early Pre-Order Discount</span>
-        </div>
-        <button onclick="openPreOrder('GodAura Pro')" class="text-white rounded-xl px-4 sm:px-5 py-2 sm:py-2.5 text-sm font-medium transition-all" style="background:var(--btn-bg);box-shadow:var(--btn-shadow)">Pre-Order</button>
-    </div>
-</div>
+                            <h3 class="text-lg sm:text-xl font-semibold mb-2" style="color:var(--text-primary)">GodAura Pro</h3>
+                            <p class="text-xs sm:text-sm leading-relaxed mb-4" style="color:var(--text-secondary)">
+                                Advanced meditation headband with <span class="accent-text-subtle">real-time brainwave tracking</span> and adaptive vibration therapy.
+                            </p>
+                            <div class="flex items-center justify-between flex-wrap gap-2">
+                                <div class="flex flex-col">
+                                    <span class="text-2xl sm:text-3xl line-through" style="color:var(--text-muted)">₹14,999</span>
+                                    <span class="text-xl sm:text-2xl font-bold accent-text-bright">₹11,999</span>
+                                    <span class="text-xs mt-0.5" style="color:#10b981;font-weight:600;">Early Pre-Order Discount</span>
+                                </div>
+                                <button onclick="openPreOrder('GodAura Pro')" class="text-white rounded-xl px-4 sm:px-5 py-2 sm:py-2.5 text-sm font-medium transition-all" style="background:var(--btn-bg);box-shadow:var(--btn-shadow)">Pre-Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
                 <div class="meditation-quote max-w-2xl mx-auto">
                     <span class="quote-mark">"</span>
                     Peace comes from within. Do not seek it without.
@@ -740,6 +754,7 @@
                             <li><a href="#about" style="color:var(--text-secondary)" class="hover:opacity-70 text-sm" onclick="event.preventDefault(); goHome();">About Us</a></li>
                             <li><a href="#research" style="color:var(--text-secondary)" class="hover:opacity-70 text-sm" onclick="event.preventDefault(); goHome();">Research</a></li>
                             <li><a href="#products" style="color:var(--text-secondary)" class="hover:opacity-70 text-sm" onclick="event.preventDefault(); goHome();">Product</a></li>
+                            <li><a href="#policies" style="color:var(--text-secondary)" class="hover:opacity-70 text-sm" onclick="event.preventDefault(); showPage('policies');">Policies</a></li>
                         </ul>
                     </div>
                     <div>
@@ -748,6 +763,7 @@
                             <li><button onclick="showPage('learnMore')" class="hover:opacity-70 text-sm" style="color:var(--text-secondary);background:none;border:none;cursor:pointer">Learn More</button></li>
                             <li><button onclick="showPage('achievements')" class="hover:opacity-70 text-sm" style="color:var(--text-secondary);background:none;border:none;cursor:pointer">Achievements</button></li>
                             <li><button onclick="showPage('allResearches')" class="hover:opacity-70 text-sm" style="color:var(--text-secondary);background:none;border:none;cursor:pointer">All Researches</button></li>
+                            <li><button onclick="showPage('policies')" class="hover:opacity-70 text-sm" style="color:var(--text-secondary);background:none;border:none;cursor:pointer">Policies</button></li>
                         </ul>
                     </div>
                     <div>
@@ -782,7 +798,7 @@
                 <div class="pt-5 sm:pt-6 flex flex-col md:flex-row justify-between items-center gap-3 sm:gap-4" style="border-top:1px solid var(--border-color)">
                     <div class="flex items-center gap-3">
                         <img src="GodAura Logo.png" alt="GodAura Logo" class="h-7 w-auto sm:h-8 rounded-lg">
-                        <span class="text-xs sm:text-sm" style="color:var(--text-muted)">GodAura Devices © 2022 — All rights reserved.</span>
+                        <span class="text-xs sm:text-sm" style="color:var(--text-muted)">GodAura Devices © 2026 — All rights reserved.</span>
                     </div>
                 </div>
             </div>
@@ -889,7 +905,69 @@
         </div>
     </div>
 
-    <!-- ==================== PRE-ORDER MODAL (UPDATED WITH PHONE) ==================== -->
+    <!-- ==================== POLICIES PAGE (NEW) ==================== -->
+    <div id="pagePolicies" class="sub-page">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+            <div class="subpage-header">
+                <button onclick="hidePage('policies')" class="back-btn"><i data-lucide="arrow-left" class="w-4 h-4"></i> Back to Home</button>
+                <span class="subpage-label">Legal & Policies</span>
+            </div>
+            <h1 class="subpage-title text-3xl sm:text-5xl md:text-6xl font-extrabold leading-[1.05] tracking-tight mt-6 sm:mt-8 mb-3 sm:mb-4" style="color:var(--text-primary)">
+                GodAura <span class="accent-text-bright">Policies</span>
+            </h1>
+            <p class="text-base sm:text-lg mb-8 sm:mb-12" style="color:var(--text-secondary)">Clear and simple policies for your peace of mind.</p>
+
+            <div class="section-card p-6 sm:p-8 mb-6">
+                <div class="policy-section">
+                    <div class="policy-badge"><i data-lucide="shield" class="w-4 h-4"></i> All Sales Final</div>
+                    <h2>All Sales Final</h2>
+                    <p>All sales are final. We do not accept returns after the one-month exchange window has passed.</p>
+                    <h3>Exchange Window</h3>
+                    <ul>
+                        <li>Once your device is delivered and activated, you have <strong>one month (30 days)</strong> to request an exchange.</li>
+                        <li>Exchanges are only approved if the fault is <strong>from our side</strong> — such as a manufacturing defect or hardware malfunction.</li>
+                        <li>The device must be in its original condition with all accessories included.</li>
+                    </ul>
+                    <h3>After One Month</h3>
+                    <p>No returns or exchanges will be processed after the 30-day window from activation. All sales are final beyond this period.</p>
+                </div>
+            </div>
+
+            <div class="section-card p-6 sm:p-8 mb-6">
+                <div class="policy-section">
+                    <div class="policy-badge"><i data-lucide="clipboard-check" class="w-4 h-4"></i> Pre-Order Terms</div>
+                    <h2>Pre-Order Terms</h2>
+                    <p>By placing a pre-order, you agree to the following terms:</p>
+                    <ul>
+                        <li><strong>No upfront charge:</strong> You will not be charged when you submit a pre-order. Payment will be collected closer to the shipping date.</li>
+                        <li><strong>Pricing:</strong> Pre-order pricing is locked at the discounted rate shown at the time of your order. The early pre-order discount is applied automatically.</li>
+                        <li><strong>Cancellation:</strong> You may cancel your pre-order at any time before it ships by contacting us on WhatsApp or email.</li>
+                        <li><strong>Delivery estimates:</strong> Shipping timelines are estimates and may change. We will keep you updated via email.</li>
+                        <li><strong>One pre-order per customer:</strong> Each customer may place one pre-order for the GodAura Pro device.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-card p-6 sm:p-8">
+                <div class="policy-section">
+                    <div class="policy-badge"><i data-lucide="file-text" class="w-4 h-4"></i> User Agreement</div>
+                    <h2>User Agreement</h2>
+                    <p>By using the GodAura website and purchasing our products, you agree to the following:</p>
+                    <ul>
+                        <li><strong>Accuracy of information:</strong> You agree to provide accurate and complete information when placing a pre-order or creating an account.</li>
+                        <li><strong>Account responsibility:</strong> You are responsible for maintaining the confidentiality of your account and for all activities that occur under it.</li>
+                        <li><strong>Intended use:</strong> GodAura devices are intended for personal wellness and relaxation. They are not medical devices and are not intended to diagnose, treat, cure, or prevent any disease.</li>
+                        <li><strong>Intellectual property:</strong> All content on this website, including text, images, and logos, is the property of GodAura Devices and may not be reproduced without permission.</li>
+                        <li><strong>Limitation of liability:</strong> GodAura Devices is not liable for any indirect, incidental, or consequential damages arising from the use of our products or website.</li>
+                        <li><strong>Changes to terms:</strong> We reserve the right to update these terms at any time. Continued use of the website constitutes acceptance of the updated terms.</li>
+                    </ul>
+                    <p class="mt-4 text-sm" style="color:var(--text-muted)">Last updated: 2026</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== PRE-ORDER MODAL ==================== -->
     <div id="preOrderModal" class="modal-overlay" onclick="if(event.target===this) closePreOrder()">
         <div id="poShell" class="rounded-[32px] p-5 sm:p-7 md:p-8 w-full max-w-lg mx-4 relative"
             style="background:var(--bg-secondary);border:1px solid var(--border-color);box-shadow:var(--shadow-lg);animation:slideInUp .4s ease-out;max-height:95vh;overflow-y:auto;">
@@ -961,7 +1039,6 @@
                     </div>
                 </div>
 
-                <!-- NEW PHONE NUMBER BLOCK -->
                 <div class="po-block">
                     <div class="po-block-title"><i data-lucide="phone"></i> Phone Number</div>
                     <div class="phone-input-group">
@@ -975,7 +1052,7 @@
                     <div class="po-block-title"><i data-lucide="shield-check"></i> Agreement</div>
                     <label class="preorder-checkbox">
                         <input type="checkbox" id="termsCheckbox">
-                        <label>I agree to the <a href="#" onclick="alert('Terms would open here.'); return false;">GodAura user agreement</a>, <a href="#" onclick="alert('Pre-order terms would open here.'); return false;">pre-order terms</a>, and applicable <a href="#" onclick="alert('Policies would open here.'); return false;">policies</a>. <span class="po-req">*</span></label>
+                        <label>I agree to the <a href="#policies" onclick="event.preventDefault(); closePreOrder(); showPage('policies'); return false;">GodAura user agreement</a>, <a href="#policies" onclick="event.preventDefault(); closePreOrder(); showPage('policies'); return false;">pre-order terms</a>, and applicable <a href="#policies" onclick="event.preventDefault(); closePreOrder(); showPage('policies'); return false;">policies</a>. <span class="po-req">*</span></label>
                     </label>
                     <label class="preorder-checkbox mt-3">
                         <input type="checkbox" id="updatesCheckbox">
@@ -1361,7 +1438,7 @@
             }
             mainSite.classList.add('hidden-page');
             document.querySelectorAll('.sub-page').forEach(p=>p.classList.remove('active'));
-            const pageMap={learnMore:'pageLearnMore',achievements:'pageAchievements',allResearches:'pageAllResearches'};
+            const pageMap={learnMore:'pageLearnMore',achievements:'pageAchievements',allResearches:'pageAllResearches',policies:'pagePolicies'};
             const target=document.getElementById(pageMap[page]);
             if(target){
                 target.classList.add('active');
@@ -1398,7 +1475,7 @@
                 const mainSite=document.getElementById('mainSite');
                 mainSite.classList.add('hidden-page');
                 document.querySelectorAll('.sub-page').forEach(p=>p.classList.remove('active'));
-                const pageMap={learnMore:'pageLearnMore',achievements:'pageAchievements',allResearches:'pageAllResearches'};
+                const pageMap={learnMore:'pageLearnMore',achievements:'pageAchievements',allResearches:'pageAllResearches',policies:'pagePolicies'};
                 const target=document.getElementById(pageMap[state.page]);
                 if(target){
                     target.classList.add('active');
@@ -1415,7 +1492,7 @@
             setTimeout(()=>lucide.createIcons(),50);
         });
 
-        // ===== PRE-ORDER FORM (UPDATED WITH PHONE AND EXPANDED COUNTRY LIST) =====
+        // ===== PRE-ORDER FORM =====
         const PO_COUNTRIES=[
             {code:'AF',name:'Afghanistan',dial:'+93'},{code:'AL',name:'Albania',dial:'+355'},
             {code:'DZ',name:'Algeria',dial:'+213'},{code:'AD',name:'Andorra',dial:'+376'},
@@ -1623,7 +1700,6 @@
             return valid;
         }
 
-        // ===== ACCOUNT BLOCK =====
         function poApplyUserToPreOrder(user){
             PO_STATE.user=user;
             $po('poAccountSignedOut').classList.add('hidden');
@@ -1666,7 +1742,6 @@
             poUpdateStateLabels();
         }
 
-        // ===== SUBMIT BUTTON LABEL =====
         function poUpdateSubmitButton(){
             const btn=$po('poSubmitBtn');
             if(!btn)return;
@@ -1678,7 +1753,6 @@
             lucide.createIcons();
         }
 
-        // ===== HEADING / INTRO / BADGE STATE =====
         function poUpdateStateLabels(){
             const heading=$po('poHeading');
             const intro=$po('poIntroText');
@@ -1697,7 +1771,6 @@
             lucide.createIcons();
         }
 
-        // ===== LOAD THE CURRENT USER'S PREORDER =====
         async function poLoadExistingPreorder(){
             if(!AUTH_STATE.user)return null;
             try{
@@ -1717,12 +1790,10 @@
             }
         }
 
-        // ===== PREFILL FROM PROFILE =====
         async function poPrefillFromExisting(){
             if(!AUTH_STATE.user) return;
 
             try{
-                // Fetch from 'preorders' table to get the actual order address
                 const {data, error} = await supabaseClient
                     .from('preorders')
                     .select('country, state, city, pincode, full_address, receive_updates, phone_country_code, phone_number')
@@ -1732,7 +1803,6 @@
                 if(error) {
                     console.error("Error fetching preorder:", error);
                 } else if (data) {
-                    // Force populate the fields
                     if(data.country) $po('poCountry').value = data.country;
                     if(data.state) $po('poStateInput').value = data.state;
                     if(data.city) $po('poCity').value = data.city;
@@ -1753,7 +1823,6 @@
             poUpdateStateLabels();
         }
 
-        // ===== OPEN / CLOSE PRE-ORDER =====
         async function openPreOrder(deviceName){
             const productName=deviceName||'GodAura Pro';
             const nameEl=$po('preOrderProductName');
@@ -1827,7 +1896,6 @@
             box.textContent='';
         }
 
-        // ===== SUBMIT / UPDATE PRE-ORDER (UPDATED WITH PHONE) =====
         async function submitPreOrder(event){
             if(event) event.preventDefault();
             hidePoErrorBox();
@@ -1887,7 +1955,6 @@
             const phoneNumber = $po('poPhoneNumber').value.trim();
 
             try{
-                // 1. Save to PROFILES table
                 const meta = sbUser.user_metadata || {};
                 const profilePayload = {
                     id: sbUser.id,
@@ -1917,7 +1984,6 @@
                     return;
                 }
 
-                // 2. Save to PREORDERS table
                 let saveError = null;
                 let savedRow = null;
 
@@ -2002,7 +2068,6 @@
             }
         }
 
-        // ===== TOAST =====
         function showToast(message){
             const toast=document.getElementById('toast');
             document.getElementById('toastMessage').textContent=message;
@@ -2016,7 +2081,6 @@
             },3500);
         }
 
-        // ===== MOBILE MENU =====
         function toggleMobileMenu(){
             const menu=document.getElementById('mobileMenu');
             const overlay=document.getElementById('mobileOverlay');
@@ -2026,7 +2090,6 @@
             setTimeout(()=>lucide.createIcons(),50);
         }
 
-        // ===== SCROLL ANIM =====
         const observer=new IntersectionObserver(entries=>{
             entries.forEach(entry=>{
                 if(entry.isIntersecting){
@@ -2039,7 +2102,6 @@
         },{threshold:.15});
         document.querySelectorAll('.section-hidden').forEach(el=>observer.observe(el));
 
-        // ===== NAV ACTIVE =====
         const sections=document.querySelectorAll('section[id]');
         const navLinks=document.querySelectorAll('.nav-link');
         window.addEventListener('scroll',()=>{
@@ -2071,7 +2133,6 @@
         document.querySelectorAll('.progress-fill').forEach(b=>{b.style.width='0%';});
         window.addEventListener('resize',()=>updateCarousel());
 
-        // ===== INIT =====
         poPopulateSelects();
 
         ['poCountry','poStateInput','poCity','poPostal','poAddress','poPhoneNumber'].forEach(id=>{
